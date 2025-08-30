@@ -1,0 +1,7 @@
+site:{domain} inurl:login
+site:{domain} filetype:pdf
+site:{domain} intitle:"index of"
+site:{domain} inurl:phpmyadmin
+site:{domain} "confidential"
+site:{domain} filetype:xls
+site:{domain} "password"

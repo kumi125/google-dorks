@@ -1,0 +1,36 @@
+
+--- Results for nytimes.com at 2025-08-30 16:28:20.118192 ---
+https://www.google.com/search?q=site:nytimes.com inurl:login
+https://www.google.com/search?q=site:nytimes.com filetype:pdf
+https://www.google.com/search?q=site:nytimes.com intitle:"index of"
+https://www.google.com/search?q=site:nytimes.com inurl:phpmyadmin
+https://www.google.com/search?q=site:nytimes.com "confidential"
+https://www.google.com/search?q=site:nytimes.com filetype:xls
+https://www.google.com/search?q=site:nytimes.com "password"
+
+--- Results for example.com at 2025-08-30 16:32:30.582825 ---
+https://www.google.com/search?q=site:example.com inurl:login
+https://www.google.com/search?q=site:example.com filetype:pdf
+https://www.google.com/search?q=site:example.com intitle:"index of"
+https://www.google.com/search?q=site:example.com inurl:phpmyadmin
+https://www.google.com/search?q=site:example.com "confidential"
+https://www.google.com/search?q=site:example.com filetype:xls
+https://www.google.com/search?q=site:example.com "password"
+
+--- Results for example.com at 2025-08-30 16:37:35.607578 ---
+https://www.google.com/search?q=site:example.com inurl:login
+https://www.google.com/search?q=site:example.com filetype:pdf
+https://www.google.com/search?q=site:example.com intitle:"index of"
+https://www.google.com/search?q=site:example.com inurl:phpmyadmin
+https://www.google.com/search?q=site:example.com "confidential"
+https://www.google.com/search?q=site:example.com filetype:xls
+https://www.google.com/search?q=site:example.com "password"
+
+--- Results for example.com at 2025-08-30 16:40:11.325156 ---
+https://www.google.com/search?q=site:example.com inurl:login
+https://www.google.com/search?q=site:example.com filetype:pdf
+https://www.google.com/search?q=site:example.com intitle:"index of"
+https://www.google.com/search?q=site:example.com inurl:phpmyadmin
+https://www.google.com/search?q=site:example.com "confidential"
+https://www.google.com/search?q=site:example.com filetype:xls
+https://www.google.com/search?q=site:example.com "password"
